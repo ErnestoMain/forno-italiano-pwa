@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="title">
+<title id="title">Forno Italiano</title>
+<circle cx="100" cy="100" r="86" stroke="#C9A46C" stroke-width="1.5" fill="none" />
+<path d="M53 140V94a47 47 0 0 1 94 0v46Z" fill="none" stroke="#3B4D38" stroke-width="5" />
+<path d="M43 151H157" stroke="#3B4D38" stroke-width="4" stroke-linecap="round" />
+<path d="M100 65C99 86 80 95 80 110a20 20 0 0 0 40 0C120 95 105 85 100 65Z" fill="#C9A46C" />
+</svg>
